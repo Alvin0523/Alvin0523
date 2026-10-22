@@ -97,9 +97,9 @@
 ## 🕹️ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/Alvin0523/mdp_ros/pull/1) in [Alvin0523/mdp_ros](https://github.com/Alvin0523/mdp_ros)
+1. ❌ Closed PR [#4](https://github.com/Alvin0523/mdp_ros/pull/4) in [Alvin0523/mdp_ros](https://github.com/Alvin0523/mdp_ros)
 
-2. 💪 Opened PR [#1](https://github.com/Alvin0523/mdp_ros/pull/1) in [Alvin0523/mdp_ros](https://github.com/Alvin0523/mdp_ros)
+2. ❌ Closed PR [#3](https://github.com/Alvin0523/mdp_ros/pull/3) in [Alvin0523/mdp_ros](https://github.com/Alvin0523/mdp_ros)
 <!--END_SECTION:activity-->
 
 ---
