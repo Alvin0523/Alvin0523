@@ -97,9 +97,9 @@
 ## 🕹️ Recent activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#4](https://github.com/Alvin0523/mdp_ros/pull/4) in [Alvin0523/mdp_ros](https://github.com/Alvin0523/mdp_ros)
+1. ℹ️ Labeled issue [#88](https://github.com/embodied-ai-nexus/Eden/issues/88) in [embodied-ai-nexus/Eden](https://github.com/embodied-ai-nexus/Eden)
 
-2. ❌ Closed PR [#3](https://github.com/Alvin0523/mdp_ros/pull/3) in [Alvin0523/mdp_ros](https://github.com/Alvin0523/mdp_ros)
+2. ❗ Opened issue [#88](https://github.com/embodied-ai-nexus/Eden/issues/88) in [embodied-ai-nexus/Eden](https://github.com/embodied-ai-nexus/Eden)
 <!--END_SECTION:activity-->
 
 ---
