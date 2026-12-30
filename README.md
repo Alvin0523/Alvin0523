@@ -19,28 +19,4 @@
 
 🤖 I started with **underwater robots** at NTU Mecatron. Now I work on **robot learning**: how a robot decides what to do, and how maps and vision help it do that over long tasks.
 
----
-
-## 🚀 Selected work
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/Alvin0523/vlash-piper"><img src="./assets/vlash.gif" alt="PiPER arm sorting balls with an asynchronous policy, shown at 4x speed" width="100%" /></a>
-<br /><b><a href="https://github.com/Alvin0523/vlash-piper">VLASH-PiPER</a></b>
-<br />π0.5 running on a real arm with a Jetson. 65% task success with async inference vs 5% for the sync baseline. <i>Clip plays at 4×.</i>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/Alvin0523/Depth-Anything-3-Underwater-Refinement"><img src="./assets/underwater.png" alt="Underwater camera image beside its predicted depth map" width="100%" /></a>
-<br /><b><a href="https://github.com/Alvin0523/Depth-Anything-3-Underwater-Refinement">Underwater Depth Anything 3</a></b>
-<br />LoRA fine-tuning that cut depth error by 59% on an unseen underwater benchmark.
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/Alvin0523/mdp"><img src="./assets/mdp.jpg" alt="MDP robot car with camera, Raspberry Pi and STM32" width="100%" /></a>
-<br /><b><a href="https://github.com/Alvin0523/mdp">MDP robot car</a></b>
-<br />ROS 2 autonomy on a Raspberry Pi 4 and STM32. 1st place in NTU MDP Task 2.
-</td>
-</tr>
-</table>
-
-**[See all projects on my website →](https://alvin0523.github.io/projects/)**
+🚀 Projects, demos and write-ups are on **[my website →](https://alvin0523.github.io/projects/)**
