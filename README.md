@@ -15,8 +15,6 @@
 
 🎓 **Computer Engineering** @ **NTU**, Singapore — **Wei Ming (Alvin)**
 
-🧠 I work on **robot intelligence**: making robots smart enough to reason and act in the real world.
-
-🤖 I started with **underwater robots** at NTU Mecatron. Now I work on **robot learning**: how a robot decides what to do, and how maps and vision help it do that over long tasks.
+🧠 I'm interested in how **robots understand the world, reason and act** in it.
 
 🚀 Projects, demos and write-ups are on **[my website →](https://alvin0523.github.io/projects/)**
