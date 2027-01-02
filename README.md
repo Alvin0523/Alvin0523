@@ -15,6 +15,6 @@
 
 🎓 **Computer Engineering** @ **NTU**, Singapore — **Wei Ming (Alvin)**
 
-🧠 I'm interested in how **robots understand the world, reason and act** in it.
+🧠 I work on **robot intelligence and embodied AI**. I'm interested in how perception, memory and decision-making come together in one system that runs on real robots.
 
 🚀 Projects, demos and write-ups are on **[my website →](https://alvin0523.github.io/projects/)**
